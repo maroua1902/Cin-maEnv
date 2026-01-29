@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "CinemaProject/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "CinemaProject/wsgi.py"
+    }
+  ]
+}
